@@ -256,6 +256,7 @@ header {
 
     & .grid-five--cols {
         grid-template-columns: repeat(5, 1fr);
+        place-items: center;
 
         & div {
             width: 16rem;
@@ -738,7 +739,7 @@ footer {
 @media (width < 918px) {
 
     html {
-        font-size: 50%;
+        font-size: 53%;
     }
 
     .common-email {
@@ -773,7 +774,7 @@ footer {
                 align-self: center;
             }
 
-            & #btn{
+            & #btn {
                 align-self: flex-start;
             }
         }
@@ -786,21 +787,55 @@ footer {
         width: 50%;
     }
 
-    .container{
-         padding: 0rem 5rem;
+    .container {
+        padding: 0rem 5rem;
     }
 
-    .section-hero .section-main .div-main{
-        width: 80%;
+    .section-hero .section-main .div-main {
+        width: 90%;
+
+        & h1 {
+            font-size: 4rem;
+            text-shadow: var(--hero-text--shadow);
+        }
     }
 
     footer {
         .footer {
 
+            &>a {
+                margin-bottom: 4rem;
+            }
+
             & .grid-four--cols {
                 grid-template-columns: minmax(150px, 1fr);
                 row-gap: 1.5rem;
             }
+        }
+    }
+}
+
+@media (width < 560px) {
+
+    .section-hero {
+        height: 100vh;
+
+        & .section-main {
+            padding: 10rem 6rem;
+
+            & .div-main {
+                width: 95%;
+            }
+        }
+    }
+
+    .container {
+        padding: 0rem 3rem;
+    }
+
+    .section-faq {
+        & .btn-div {
+            min-width: 250px;
         }
     }
 }
