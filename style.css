@@ -192,7 +192,7 @@ header {
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
-    overflow-x: hidden;
+    overflow: hidden;
 
     &::before {
         content: "";
@@ -623,23 +623,44 @@ footer {
 
 /*****? Media Queries *****/
 
+@media (width < 1330px) {
+
+    #section-hero {
+
+        & #section-main {
+
+            & .div-main {
+                width: 65%;
+
+                & .common-email {
+
+                    & #email1 {
+                        padding-right: 13rem;
+                    }
+
+                    & button {
+                        padding: 1.5rem 3rem;
+
+                        & span {
+                            flex-shrink: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 @media (width < 1200px) {
+
     html {
         font-size: 56.25%;
     }
 
-    .common-email {
+    #section-hero {
 
-        & #email1 {
-            padding-right: 13rem;
-        }
-
-        & button {
-            padding: 1.5rem 3rem;
-
-            & span {
-                flex-shrink: 0;
-            }
+        & #section-main {
+            padding: 0 6rem;
         }
     }
 
@@ -738,6 +759,16 @@ footer {
 
 @media (width < 918px) {
 
+    #section-hero {
+
+        & #section-main {
+
+            & .div-main {
+                width: 75%;
+            }
+        }
+    }
+
     html {
         font-size: 53%;
     }
@@ -817,14 +848,18 @@ footer {
 
 @media (width < 560px) {
 
-    .section-hero {
-        height: 100vh;
+    #section-hero {
+        height: 110vh;
 
-        & .section-main {
-            padding: 10rem 6rem;
+        & #section-main {
+            padding: 0rem 6rem 4rem 6rem;
 
             & .div-main {
-                width: 95%;
+                width: 100%;
+
+                & p {
+                    font-weight: 400;
+                }
             }
         }
     }
